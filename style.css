@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+.container {
+  width: 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+button {
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#saveBtn {
+  background: #1cc88a;
+  color: white;
+}
+
+#saveBtn:hover {
+  background: #17a673;
+}
+
+.dark-toggle {
+  background: #4e73df;
+  color: white;
+}
+
+.dark-toggle:hover {
+  background: #2e59d9;
+}
+
+.danger {
+  background: #e74a3b;
+  color: white;
+}
+
+.danger:hover {
+  background: #be2617;
+}
+
+#displayName {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: #1e1e1e;
+}
+
+.dark-mode .container {
+  background: #2c2c2c;
+  color: white;
+}
+
+.dark-mode input {
+  background: #444;
+  color: white;
+  border: 1px solid #666;
+}
